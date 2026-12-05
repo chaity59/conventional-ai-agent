@@ -61,7 +61,7 @@ The workflow consists of two main parts:
 
 ## Workflow Preview
 
-![Conventional AI Agent Workflow](screenshots/workflow.png)
+![Conventional AI Agent Workflow](workflow.png)
 
 ## Author
 
