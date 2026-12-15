@@ -18,7 +18,7 @@
         "filter": {
           "folderId": {
             "__rl": true,
-            "value": "1C5-06_muleGJs6uioQAJyg7OjD3pbRRk",
+            "value": "YOUR_GOOGLE_DRIVE_FOLDER_ID",
             "mode": "list",
             "cachedResultName": "Algorithm",
             "cachedResultUrl": "https://drive.google.com/drive/folders/1C5-06_muleGJs6uioQAJyg7OjD3pbRRk"
@@ -35,10 +35,7 @@
       "id": "fab0eb9c-afa1-4899-87f8-31b4bb0bf62e",
       "name": "Search files and folders",
       "credentials": {
-        "googleDriveOAuth2Api": {
-          "id": "3yRMKELGUcgILatV",
-          "name": "Google Drive account 1237"
-        }
+        
       }
     },
     {
@@ -60,10 +57,7 @@
       "id": "d972c743-6cd0-4f76-89f7-998dd6ca3756",
       "name": "Download file",
       "credentials": {
-        "googleDriveOAuth2Api": {
-          "id": "3yRMKELGUcgILatV",
-          "name": "Google Drive account 1237"
-        }
+        
       }
     },
     {
@@ -90,10 +84,7 @@
       "id": "a3d0b248-13fd-41ae-842f-f46a713bf59e",
       "name": "Embeddings Google Gemini",
       "credentials": {
-        "googlePalmApi": {
-          "id": "wYssDN2eTO00jeSx",
-          "name": "Google Gemini(PaLM) Api account 1741"
-        }
+        
       }
     },
     {
@@ -144,16 +135,13 @@
       "id": "8af9d3a7-4075-4631-b21e-9a876d5cde18",
       "name": "Pinecone Vector Store",
       "credentials": {
-        "pineconeApi": {
-          "id": "X6jylZmUdYzoSa2a",
-          "name": "Pinecone account 275"
-        }
+       
       }
     },
     {
       "parameters": {
         "httpMethod": "POST",
-        "path": "f374da9a-4685-4c38-8f74-cf8ddb51f5a6",
+        "path": "YOUR_WEBHOOK_PATH",
         "responseMode": "responseNode",
         "options": {}
       },
@@ -197,10 +185,7 @@
       "id": "08595436-8518-4f95-82e3-89df1ac8673b",
       "name": "Google Gemini Chat Model",
       "credentials": {
-        "googlePalmApi": {
-          "id": "wYssDN2eTO00jeSx",
-          "name": "Google Gemini(PaLM) Api account 1741"
-        }
+       
       }
     },
     {
@@ -236,10 +221,7 @@
       "id": "1437c5d8-86a0-43c4-9282-5905b9f0ad4d",
       "name": "Pinecone Vector Store2",
       "credentials": {
-        "pineconeApi": {
-          "id": "X6jylZmUdYzoSa2a",
-          "name": "Pinecone account 275"
-        }
+       
       }
     },
     {
@@ -253,10 +235,7 @@
       "id": "9b1b13e2-38e6-4f27-8efc-ec3a2942fa44",
       "name": "Embeddings Google Gemini1",
       "credentials": {
-        "googlePalmApi": {
-          "id": "wYssDN2eTO00jeSx",
-          "name": "Google Gemini(PaLM) Api account 1741"
-        }
+       
       }
     },
     {
@@ -272,10 +251,7 @@
       "id": "7a3aa18c-d518-417f-97a8-59615d25a16c",
       "name": "Google Gemini Chat Model1",
       "credentials": {
-        "googlePalmApi": {
-          "id": "wYssDN2eTO00jeSx",
-          "name": "Google Gemini(PaLM) Api account 1741"
-        }
+        
       }
     },
     {
@@ -469,7 +445,7 @@
   "versionId": "11a2b0c0-7eb9-4655-be2f-1d2cda18af8a",
   "meta": {
     "templateCredsSetupCompleted": true,
-    "instanceId": "5f00bba974abf03cb5183d4d65f8a9645a781b04770df6a7d08284fca87d50b3"
+    "instanceId": ""
   },
   "nodeGroups": [],
   "id": "Gw1BezHeheBRbOjo",
